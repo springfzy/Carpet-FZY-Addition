@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "carpet-fzy-addition",
+	"version": "${version}",
+	"name": "Carpet-FZY-Addition",
+	"description": "FZY villager optimization addon for Carpet.",
+	"icon": "assets/carpet-fzy-addition/icon.png",
+	"authors": [
+		"FZY"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.carpet.fzy.FZYExtension"
+		],
+		"client": [
+			"com.carpet.fzy.client.FZYClientInit"
+		]
+	},
+	"mixins": [
+		"carpet-fzy-addition.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"carpet": "*"
+	}
+
+}

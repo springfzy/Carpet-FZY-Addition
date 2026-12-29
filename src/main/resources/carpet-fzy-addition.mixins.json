@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.carpet.fzy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemFrameInteractMixin",
+    "AbstractBoatMixin",
+    "ShulkerMixin",
+    "MobMixin",
+    "PlacementProtocolMixin",
+    "WarehouseBlockEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
